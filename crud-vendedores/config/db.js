@@ -1,7 +1,7 @@
 const mysql = require("mysql2/promise");
 
 const pool = mysql.createPool({
-  host: "ytrolley.proxy.rlwy.net",
+  host: "trolley.proxy.rlwy.net",
   user: "root",
   password: "EPDpOdIOUlaQzANLUvjmfPzHEYTyMzQy",
   database: "railway",
